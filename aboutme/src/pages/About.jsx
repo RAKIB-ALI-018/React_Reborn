@@ -3,7 +3,7 @@ import React from 'react';
 const About = () => {
   return (
     <div>
-         <h1 className='font-bold text-4xl'>About Page</h1>
+        <h1 className='text-5xl font-bold'>About</h1>
       
     </div>
   );
